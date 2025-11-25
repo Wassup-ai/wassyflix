@@ -1,24 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
+import Anavbar from './components/Anavbar';
+import Bhome from './components/Bhome';
+import Cheat from './components/Cheat';
+import CmoviesCrousel from './components/CmoviesCrousel'
+import DfancyCards from './components/DfancyCards';
+import Eaquestions from './components/Eaquestions';   
+import Footer from './components/Footer'
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+   <>
+   <Anavbar /> 
+   <Bhome /> 
+   <Cheat />
+   <CmoviesCrousel />
+   <DfancyCards />
+   <Eaquestions />
+   <Footer />
+   </>
   );
 }
 

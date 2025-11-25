@@ -1,0 +1,100 @@
+.reasons {
+background-color: #000000; 
+padding: 30px 157px;
+max-width: 1200px;
+}
+
+.reasons h2 {
+  font-size: 1.875rem; 
+  color: white;
+  margin-bottom: 10px;
+  max-width: 1200px;
+  font-weight: 400;
+  font-family: 'Netflix Sans', Arial, sans-serif;
+}
+
+.reasons-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.reason-card {
+  position: relative; 
+  background-color: #1d1931;
+  padding: 20px;
+  border-radius: 20px;
+  width: 288px;
+  min-height: 260px;
+  box-sizing: border-box;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+}
+
+.corner-icon {
+  position: absolute;
+  bottom: 1px;
+  right: -155px;
+  width: 595px;
+  height: 78px !important;
+  object-fit: contain;
+}
+
+.corner-icon1 {
+  position: absolute;
+  bottom: 1px;
+  right: -161px;
+  width: 595px;
+  height: 78px !important;
+  object-fit: contain;
+}
+
+.corner-icon2 {
+  position: absolute;
+  bottom: 1px;
+  right: -162px;
+  width: 595px;
+  height: 78px !important;
+  object-fit: contain;
+}
+
+.corner-icon3 {
+  position: absolute;
+  bottom: 1px;
+  right: -159px;
+  width: 587px;
+  height: 78px !important;
+  object-fit: contain;
+}
+
+
+.reason-card:hover {
+  transform: translateY(-5px);
+}
+
+.reason-card img {
+  height: 50px;
+
+}
+
+.reason-card h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin-top: 0px;
+  font-family: 'Netflix Sans', Arial, sans-serif;
+}
+
+
+.reason-card p {
+  margin-top: -10px;
+  font-size: medium;
+  color:#b3b3b3;
+  font-weight: 400;
+font-family: 'Netflix Sans', Arial, sans-serif;
+  
+}
+

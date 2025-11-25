@@ -1,0 +1,73 @@
+.navv {
+  position:absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100000;
+  padding: 24px 147px;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.navv-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navv-logo {
+  width: 148px;
+}
+
+.navv-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.lang-box {
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: 1px solid #545353;
+  padding: 6px 14px;
+  border-radius: 4px;
+  color: white;
+  width: 100px;
+  height: 19px;
+}
+
+
+
+.lang-box select {
+  background: transparent !important;
+  border: none;
+  color: rgb(236, 227, 227);
+  outline: none;
+  font-size: 14px;
+    cursor: pointer;
+}
+
+.signin-btn {
+  background: #e50914;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  width:97px;
+  height:32px;
+}
+
+.signin-btn:hover {
+  background: #f6121d;
+}
+
+.lang-svg {
+  width: 18px;
+  height: 18px;
+  fill: white;  
+  margin-top: 3px;
+  margin-left: 2px;
+}
+
